@@ -8,6 +8,8 @@ dependencies = [
     "langchain>=1.2.10",
     "langchain-core>=1.2.15",
     "langchain-huggingface>=1.2.0",
+    "langchain-openai>=1.1.10",
     "langgraph>=1.0.9",
+    "openai>=2.24.0",
     "python-dotenv>=1.2.1",
 ]
